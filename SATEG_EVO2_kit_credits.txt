@@ -2,5 +2,6 @@ Handset: Apple iPhone 15 Pro Max Black by polyman Studio (Polyman_3D).
 https://sketchfab.com/3d-models/apple-iphone-15-pro-max-black-df17520841214c1792fb8a44c6783ee7
 Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
 https://creativecommons.org/licenses/by/4.0/
-Changes: uniformly scaled to 159.9mm tall; SATEG real app dashboard mapped to display; assembled with SATEG equipment; existing project texture optimization retained.
+Changes: removed both coincident Apple emblem geometry components from the handset rear, preserving the original back panel and cameras; uniformly scaled to 159.9mm tall; SATEG real app dashboard mapped to display; assembled with SATEG equipment; existing project texture optimization retained.
 SATEG generator, controller and dashboard: original SATEG project materials.
+
